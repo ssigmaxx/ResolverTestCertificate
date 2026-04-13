@@ -1,0 +1,19 @@
+# paths.ini — resource path configuration for Resolver Test Certificate Generator
+#
+# Copy this file to paths.ini and fill in the absolute paths for your system.
+# paths.ini is listed in .gitignore and must NOT be committed to version control.
+#
+# On first run the application will prompt you to locate each file and then
+# write the updated paths.ini automatically.
+
+[Paths]
+# Absolute path to the company logo image (PNG, JPG, BMP, or GIF)
+logo_path =
+
+# Absolute path to the limiting-values Excel workbook
+# (contains nominal specs and tolerances for each resolver type)
+limit_values_path =
+
+# Absolute path to the company (Firmenname) database Excel workbook
+# (stores which certificate parameters each customer uses)
+firmenname_database_path =

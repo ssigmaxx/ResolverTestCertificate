@@ -1,0 +1,11 @@
+# Core dependencies
+pandas>=2.0.0
+numpy>=1.24.0
+openpyxl>=3.1.0
+scipy>=1.11.0
+matplotlib>=3.7.0
+reportlab>=4.0.0
+
+# Windows-only: single-instance guard
+# Install on Windows only — not required on macOS/Linux for development
+pywin32>=306; sys_platform == "win32"
